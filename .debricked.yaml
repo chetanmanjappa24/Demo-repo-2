@@ -1,1 +1,4 @@
-
+runtimes:
+  - pURL: "pkg:apk/alpine/php83@8.3.6-r0"
+  - name: "php"
+    version: "8.3.0"
